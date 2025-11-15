@@ -1,0 +1,2 @@
+const getProducts = () => {}
+const getProduct = () => {}
